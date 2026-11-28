@@ -34,9 +34,9 @@ Official guide: https://docs.github.com/en/pages/quickstart
 
 ## Content notes
 
-The CV dated October 1, 2026 is the main source for this draft. Under-review papers remain marked under review. No invented acceptance or private paper link is included.
+The current CV and publication list were updated on November 29, 2026. “Know Your Role, Take Your Turn” is listed as Findings of EACL 2027; papers without an acceptance venue remain marked under review.
 
-The published RAG paper uses the author order on ACL Anthology. The legal paper uses the published title **Style Translation**, which differs from **Style Optimization** in the CV, and the published coauthor order (Szu-Ju Chen, Jing Jin, Sheng-Lun Wei, Chien-Hung Chen, Hsin-Hsi Chen).
+Publication titles, venues, and author display follow the current CV; public paper and project links point to the corresponding published records.
 
 ## Design
 
